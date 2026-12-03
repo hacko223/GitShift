@@ -38,7 +38,7 @@ Most Git GUIs either cost money, limit features behind a paywall, or force you t
 | Dark theme | Dark-only UI — intentional, this is a developer tool |
 
 ---
-##Preview
+## Preview
 ![GitShift Main Interface](./assets/preview-main.png)
 ![GitShift Main Interface](./assets/preview-profiles.png)
 ![GitShift Main Interface](./assets/preview-vault.png)
