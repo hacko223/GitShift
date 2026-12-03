@@ -38,7 +38,12 @@ Most Git GUIs either cost money, limit features behind a paywall, or force you t
 | Dark theme | Dark-only UI — intentional, this is a developer tool |
 
 ---
+##Preview
+![GitShift Main Interface](./assets/preview-main.png)
+![GitShift Main Interface](./assets/preview-profiles.png)
+![GitShift Main Interface](./assets/preview-vault.png)
 
+---
 ## RAM Usage
 
 GitShift is built on Electron, which means it carries a Chromium runtime. Here's what to expect:
@@ -165,9 +170,7 @@ Please make sure to add the MPL 2.0 license header to any new source files:
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 ```
-
 ---
-
 ## License
 
 [Mozilla Public License 2.0](./LICENSE)
